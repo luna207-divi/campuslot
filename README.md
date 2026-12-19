@@ -60,7 +60,7 @@ campusslot/
      - **Faculty**: Dr. Ananya Rao
      - **Administrator**: Campus Administrator
 
----
+-----
 
 ## Supabase Production Setup (Optional)
 
@@ -73,7 +73,7 @@ campusslot/
    ```
 4. Never place `service_role` keys inside frontend `.env` variables.
 
------
+---
 
 ## GitHub & Vercel Deployment
 

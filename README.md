@@ -17,7 +17,7 @@ CampusSlot is a full-stack web application designed to centralize campus resourc
 - **Digital Booking Pass (QR + PDF + `.ics`)**: Generates a scannable QR pass linked to a privacy-preserving verification route (`/verify/:token`) that never exposes personal user details, plus downloadable PDF and calendar invites.
 - **Admin Analytics & Resource Governance**: Interactive Recharts dashboards (weekly trends, top resources, department breakdown, peak hours, approval stats), resource archiving, maintenance scheduling, and academic timetable blocking.
 
----
+------
 
 ## Project Structure
 

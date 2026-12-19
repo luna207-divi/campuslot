@@ -4,7 +4,7 @@
 
 CampusSlot is a full-stack web application designed to centralize campus resource discovery, real-time availability checking, conflict-free reservation workflows, digital QR pass verification, and administrative approvals for students, faculty members, and campus administrators.
 
----
+-----
 
 ## Key Features
 
@@ -90,3 +90,7 @@ campusslot/
    - Import the GitHub repository in [vercel.com](https://vercel.com).
    - Framework Preset: **Vite**, Build Command: `npm run build`, Output Directory: `dist`.
    - Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Environment Variables (or omit to run in Demo Mode).
+3. ## Contributors
+   -bhargav0720
+   -ksitlab14
+

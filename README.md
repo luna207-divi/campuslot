@@ -92,5 +92,7 @@ campusslot/
    - Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Environment Variables (or omit to run in Demo Mode).
 3. ## Contributors
    -bhargav0720
+   -muhammedumer2214
+   
    
 

@@ -73,7 +73,7 @@ campusslot/
    ```
 4. Never place `service_role` keys inside frontend `.env` variables.
 
----
+-----
 
 ## GitHub & Vercel Deployment
 
